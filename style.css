@@ -1,0 +1,70 @@
+/*style.css*/
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    line-height: 1.5;
+    min-height: 100vh;
+    background: #192842;
+    flex-direction: column;
+    margin: 0;
+}
+
+.main {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 35px rgba(255, 255, 255, 0.6);
+    padding: 10px 20px;
+    transition: transform 0.3s ease-in-out,box-shadow 0.3s ease-in-out;  
+    width: 500px;
+    text-align: center;
+    opacity: 1;
+}
+.main:hover{
+    transform: scale(1.1); 
+   box-shadow: 0 0 45px rgba(255,255,255,0.8);     
+}
+
+
+h4 {
+    
+     color: #192842;
+}
+label {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-align: left;
+    color: #000;
+    font-weight: bold;
+}
+input {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 2px solid #192842;
+    border-radius: 15px;
+}
+
+button {
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    background-color:#367fa9;
+    width: 100%;
+    font-size: 16px;
+}
+
+.wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

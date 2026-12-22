@@ -1,0 +1,399 @@
+/*--------------------------------------------------------------------- File Name: style.css ---------------------------------------------------------------------*/
+
+/*--------------------------------------------------------------------- import Fonts ---------------------------------------------------------------------*/
+
+@import url('https://fonts.googleapis.com/css?family=Rajdhani:300,400,500,600,700');
+@import url('https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i');
+@import url('https://fonts.googleapis.com/css?family=Dancing+Script&display=swap');
+@font-face {
+font-family: "Righteous";
+src: url("../fonts/BalooChettan-Regular.ttf");
+src: url("../fonts/BalooChettan-Regular.ttf");
+}
+
+/*****---------------------------------------- 1) font-family: 'Rajdhani', sans-serif;
+ 2) font-family: 'Poppins', sans-serif;
+ ----------------------------------------*****/
+
+
+/*--------------------------------------------------------------------- import Files ---------------------------------------------------------------------*/
+
+@import url(animate.min.css);
+@import url(normalize.css);
+@import url(icomoon.css);
+@import url(css/font-awesome.min.css);
+@import url(meanmenu.css);
+@import url(owl.carousel.min.css);
+@import url(swiper.min.css);
+@import url(slick.css);
+@import url(jquery.fancybox.min.css);
+@import url(jquery-ui.css);
+@import url(nice-select.css);
+@import url(https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css);
+@import url(https://cdnjs.cloudflare.com/ajax/libs/mdbootstrap/4.4.3/css/mdb.min.css);
+
+/*--------------------------------------------------------------------- skeleton ---------------------------------------------------------------------*/
+
+* {
+     box-sizing: border-box !important;
+     transition: ease all 0.5s;
+}
+
+html {
+     scroll-behavior: smooth;
+}
+
+
+
+body {
+	 text-transform:capitalize;
+     color: #000;
+     font-size: 16px;
+     font-family: Arial, sans-serif;
+     line-height: 1.80857;
+     font-weight: normal;
+     overflow-x: hidden;
+}
+
+th
+{
+		text-align:center;
+		text-transform:capitalize;
+		font-weight:bold;
+		
+}
+a {
+     color: #fff;
+     text-decoration: none !important;
+     outline: none !important;
+     -webkit-transition: all .3s ease-in-out;
+     -moz-transition: all .3s ease-in-out;
+     -ms-transition: all .3s ease-in-out;
+     -o-transition: all .3s ease-in-out;
+     transition: all .3s ease-in-out;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+     letter-spacing: 0;
+     font-weight: normal;
+     position: relative;
+     padding: 0 0 10px 0;
+     font-weight: normal;
+     line-height: normal;
+     color: #111111;
+     margin: 0
+}
+.container1{ 
+     width: 100%;
+     height: 100%;
+     padding-right: 15px;
+     padding-left: 15px;
+     margin-left: auto;
+     margin-right: auto;
+    
+}
+.f1{
+    margin-top: 0;
+    font-size: 40px;
+    font-style: oblique ;
+    color:whitesmoke;
+}
+h1 {
+     font-size: 24px
+     
+}
+
+h2 {
+     font-size: 22px
+}
+
+h3 {
+     font-size: 18px
+}
+
+h4 {
+     font-size: 16px
+}
+
+h5 {
+     font-size: 14px
+}
+
+h6 {
+     font-size: 13px
+}
+
+*,
+*::after,
+*::before {
+     -webkit-box-sizing: border-box;
+     -moz-box-sizing: border-box;
+     box-sizing: border-box;
+}
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a {
+     color: #212121;
+     text-decoration: none!important;
+     opacity: 1
+}
+
+button:focus {
+     outline: none;
+}
+
+
+
+p {
+     margin: 20px;
+     font-weight:bold;
+     font-size: 15px;
+     
+     line-height: 24px;
+}
+
+
+
+a {
+     color: #222222;
+     text-decoration: none;
+     outline: none !important;
+}
+
+a,
+.btn {
+     text-decoration: none !important;
+     outline: none !important;
+     -webkit-transition: all .3s ease-in-out;
+     -moz-transition: all .3s ease-in-out;
+     -ms-transition: all .3s ease-in-out;
+     -o-transition: all .3s ease-in-out;
+     transition: all .3s ease-in-out;
+}
+
+/*img {
+     max-width: 100%;
+     height: auto;
+}
+*/
+ :focus {
+     outline: 0;
+}
+
+.paddind_bottom_0 {
+     padding-bottom: 0 !important;
+}
+
+
+
+.lead {
+     font-size: 18px;
+     line-height: 30px;
+     color: #767676;
+     margin: 0;
+     padding: 0;
+}
+
+
+
+
+
+
+
+button {
+     border: 0;
+     margin: 0;
+     padding: 0;
+     cursor: pointer;
+}
+
+
+
+
+
+.padding_0{
+     padding: 0px;
+}
+
+
+.logo {
+    width: 15%;
+    float: left;
+}
+
+
+.box_1 {
+    width: 15%;
+    float: left;
+    background-color: #ffffff;
+    height: 100%;
+    padding: 10px 10px 10px 10px;
+    box-shadow: 0px 0px 4px 0px;
+    border-radius: 2px;
+    margin-right: 55px;
+}
+
+.box_3 {
+    width: 18%;
+    float: left;
+    background-color: #ffffff;
+   
+    padding: 10px 0px 0px 0px;
+    box-shadow: 0px 0px 4px 0px;
+    border-radius: 2px;
+    margin-right: 55px;
+}
+
+
+
+.box_2 {
+    width: 18%;
+    float: left;
+    background-color: #ffffff;
+    height: 100%;
+    padding: 10px 10px 10px 10px;
+    box-shadow: 0px 0px 4px 0px;
+    border-radius: 2px;
+    margin-right: 65px;
+}
+
+
+img{
+ transition: transform 0.5s ease-in-out;   
+}
+img:hover{
+    transform: scale(1.2); 
+
+    
+}
+
+    
+
+
+.food_text{
+    width: 100%;
+    float: left;
+    color: #000;
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 0px;
+    font-style:  oblique;
+}
+.food_text:hover{
+    color: #7dddf6; 
+}
+
+h1.choose_text {
+    width: 100%;
+    float: left;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding-top: 15px;
+}
+
+
+.image_5{
+    width: 100%;
+    float: left;
+}
+
+.food_taital {
+    width: 100%;
+    float: left;
+    border-left: 2px solid #e8edf0;
+    padding-left: 20px;
+    font-size: 12px;
+    color: #fbfdfe;
+}
+.food_taital a{
+    color: #fbfdfe;
+}
+.food_taital a:hover{
+    color: #33d0f2;
+}
+.food_taital_1 {
+    width: 100%;
+    float: left;
+    border-left: 2px solid #e8edf0;
+    padding-left: 6px;
+    font-size: 12px;
+    color: #fbfdfe;
+}
+.food_taital_1 a{
+    color: #fbfdfe;
+}
+.food_taital_1 a:hover{
+    color: #33d0f2;
+}
+.food_taital_2 {
+    width: 100%;
+    float: left;
+    border-left: 2px solid #e8edf0;
+    padding-left: 4px;
+    font-size: 12px;
+    color: #fbfdfe;
+}
+.food_taital_2 a{
+    color: #fbfdfe;
+}
+.food_taital_2 a:hover{
+    color: #33d0f2;
+}
+.Locations_padding0{
+    padding-left: 4px;
+}
+.rating_main{
+    width: 100%;
+    float: left;
+}
+.rating_left{
+    width: 40%;
+    float: left;
+}
+.rating_right{
+    width: 60%;
+    float: left;
+}
+
+.food_taital_3 {
+    width: 100%;
+    float: left;
+    padding-left: 4px;
+    font-size: 12px;
+    color: #fbfdfe;
+}
+.food_taital_3 a{
+    color: #fbfdfe;
+}
+.food_taital_3 a:hover{
+    color: #33d0f2;
+}
+
+
+
+.contact_section1 {
+    width: 100%;
+    height: 100%;
+    float: left;
+    padding-bottom: 75px;
+}
+
+
+.footer_text{
+    width: 70%;
+    float: left;
+    font-size: 16px;
+    color: #fefefe;
+    margin-left: 0px;
+}
+
